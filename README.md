@@ -1,2 +1,2 @@
-# codon-optimization-portfolio
+# ecoli_codon_optimization
 codon optimization
